@@ -31,7 +31,7 @@
 ## External references (cited in RULESET_QUALITY_BENCHMARK.md)
 - [Benchmark README at pinned commit (A113L/hashcat-rules-comparison)](https://github.com/A113L/hashcat-rules-comparison/blob/cc99ee6a69b767b0991ebdb17ba8b3870bfbbb72/README.md)
 - [RULEOPS rules catalog at pinned commit](https://github.com/A113L/hashcat-rules-comparison/blob/cc99ee6a69b767b0991ebdb17ba8b3870bfbbb72/RULEOPS_RULES.md)
-- [Pinned source commit](https://github.com/A113L/hashcat-rules-comparison/commit/cc99ee6a69b767b0991ebdb17ba8b3870bfbbb72)
+- [Pinned source commit](https://github.com/A113L/hashcat-rules-comparison/commit/8d56646432fe03c5af950d5fe8c997ff554b505c)
 - [Hashcat (project homepage)](https://hashcat.net/hashcat/)
 
 ## Other
